@@ -1,0 +1,31 @@
+{
+  "tfidf": {
+    "queries": 32,
+    "hit@1": 0.7812,
+    "hit@3": 0.9375,
+    "mrr": 0.8698,
+    "latency_ms_per_query": 0.272
+  },
+  "tfidf+expansion": {
+    "queries": 32,
+    "hit@1": 0.875,
+    "hit@3": 1.0,
+    "mrr": 0.9375,
+    "latency_ms_per_query": 0.279
+  },
+  "bm25": {
+    "queries": 32,
+    "hit@1": 0.7812,
+    "hit@3": 0.9375,
+    "mrr": 0.8698,
+    "latency_ms_per_query": 0.032
+  },
+  "bm25+expansion": {
+    "queries": 32,
+    "hit@1": 0.875,
+    "hit@3": 1.0,
+    "mrr": 0.9375,
+    "latency_ms_per_query": 0.036
+  },
+  "chunks": 36
+}

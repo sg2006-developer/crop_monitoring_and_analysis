@@ -1,0 +1,32 @@
+{"query": "lower leaves of my maize are turning pale yellow", "relevant": ["nitrogen"]}
+{"query": "how should I split urea doses for rice", "relevant": ["nitrogen", "crop_cereals"]}
+{"query": "crop is falling over and full of aphids after heavy fertiliser", "relevant": ["nitrogen"]}
+{"query": "purple leaves and weak roots in young plants", "relevant": ["phosphorus"]}
+{"query": "when to apply DAP", "relevant": ["phosphorus"]}
+{"query": "too much phosphate causing zinc problems", "relevant": ["phosphorus"]}
+{"query": "brown burnt edges on old banana leaves", "relevant": ["potassium"]}
+{"query": "which potash source for potato", "relevant": ["potassium"]}
+{"query": "magnesium deficiency after lots of potash", "relevant": ["potassium"]}
+{"query": "soil pH is 4.8, what should I add", "relevant": ["soil_ph"]}
+{"query": "how much lime for acidic field", "relevant": ["soil_ph"]}
+{"query": "sodic soil with poor drainage, gypsum dose", "relevant": ["soil_ph"]}
+{"query": "plants wilting in the afternoon, no rain for weeks", "relevant": ["water_stress"]}
+{"query": "how to save water when irrigating paddy", "relevant": ["water_stress", "crop_cereals"]}
+{"query": "drought tolerant crops for low rainfall area", "relevant": ["water_stress", "crop_pulses"]}
+{"query": "field flooded after monsoon, plants yellow", "relevant": ["waterlogging"]}
+{"query": "drainage for heavy rain in cotton", "relevant": ["waterlogging", "crop_fibre_cash"]}
+{"query": "chickpea flowers dropping in very hot weather", "relevant": ["heat_stress", "crop_pulses"]}
+{"query": "protect crop during heat wave", "relevant": ["heat_stress"]}
+{"query": "frost expected tonight, how to protect papaya", "relevant": ["cold_stress", "crop_fruits"]}
+{"query": "cold weather damaging banana", "relevant": ["cold_stress", "crop_fruits"]}
+{"query": "powdery mildew on grapes after humid week", "relevant": ["humidity_disease", "crop_fruits"]}
+{"query": "rice blast risk in humid weather", "relevant": ["humidity_disease"]}
+{"query": "what is the 4R approach", "relevant": ["fertilizer_practice"]}
+{"query": "soil health card fertiliser recommendation", "relevant": ["fertilizer_practice"]}
+{"query": "combine compost with chemical fertiliser", "relevant": ["fertilizer_practice"]}
+{"query": "zinc deficiency in flooded rice", "relevant": ["crop_cereals"]}
+{"query": "maize moisture stress at silking", "relevant": ["crop_cereals"]}
+{"query": "Rhizobium inoculation for lentil", "relevant": ["crop_pulses"]}
+{"query": "mango flowers dropping because of rain", "relevant": ["crop_fruits"]}
+{"query": "growing jute in standing water", "relevant": ["crop_fibre_cash"]}
+{"query": "coffee shade and mulch", "relevant": ["crop_fibre_cash"]}
