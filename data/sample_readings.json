@@ -1,0 +1,10 @@
+[
+  {"name": "Healthy rice paddy", "crop": "rice",
+   "readings": {"N": 80, "P": 46, "K": 40, "temperature": 23.8, "humidity": 82, "ph": 6.4, "rainfall": 230}},
+  {"name": "Maize: low nitrogen, dry spell", "crop": "maize",
+   "readings": {"N": 35, "P": 48, "K": 20, "temperature": 24, "humidity": 60, "ph": 6.3, "rainfall": 40}},
+  {"name": "Chickpea: heat wave, acidic soil", "crop": "chickpea",
+   "readings": {"N": 40, "P": 66, "K": 79, "temperature": 29, "humidity": 17, "ph": 5.2, "rainfall": 80}},
+  {"name": "Coffee: waterlogged, low potassium", "crop": "coffee",
+   "readings": {"N": 100, "P": 30, "K": 15, "temperature": 25.5, "humidity": 80, "ph": 6.8, "rainfall": 290}}
+]
