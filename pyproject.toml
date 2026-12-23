@@ -1,0 +1,47 @@
+[project]
+name = "crop-advisor"
+version = "1.0.0"
+description = "Agentic crop health monitoring and advisory: data checks, crop risk detection, and RAG-grounded advice."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn[standard]==0.34.0",
+    "pydantic==2.10.4",
+    "numpy==2.2.1",
+    "pandas==2.2.3",
+    "scikit-learn==1.6.0",
+    "joblib==1.4.2",
+    "requests==2.32.3",
+    "python-dotenv==1.0.1",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit==1.41.1"]
+dev = ["pytest==8.3.4", "httpx==0.28.1", "ruff==0.8.4"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["crop_advisor"]
+
+[tool.setuptools.package-data]
+crop_advisor = ["knowledge/*.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore:Unknown solver options:UserWarning",
+    "ignore::DeprecationWarning:starlette.*",
+]
