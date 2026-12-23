@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .vscode/
 *.pdf
+.venv/
+.pytest_cache/
+.ruff_cache/
+artifacts/*.joblib
+*.egg-info/
+build/

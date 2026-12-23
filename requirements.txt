@@ -1,8 +1,0 @@
-astrapy
-langchain
-langchain-community
-langchain-ibm
-langchain-astradb
-pypdf
-python-dotenv
-streamlit
